@@ -31,28 +31,31 @@
 
 **开始之前，请务必按顺序阅读：**
 
-1. QUALITY_STANDARD.md — 质量标准与验收规范（所有成果的及格线）
-2. prompts/00_通用前言.md — 所有队友共通的目标、检索规范、提交与返修流程
-3. 你的分工提示词（见 prompts/ 目录），按里面的「第一件事」开始做
-4. docs/实践记录手册写作规范.md — 每次课后写手册必须遵守
+1. `prompts/00_START_HERE_通用前言_开工前先发给你的WorkBuddy.md` — 目标、边界、检索要求、求助与沉淀（**含开工前发什么给 WorkBuddy 的清单**）
+2. `prompts/01_质量标准与验收规范_开工前发给你的WorkBuddy.md` — 验收红线
+3. 你本人那份分工提示词（`prompts/02`~`05`，文件名带你的名字）
+4. `prompts/06_实践记录手册写作规范_每次课发给你的WorkBuddy.md` — 每次课后写手册必须遵守
+
+> 一句话：**`prompts/` 里 00~06 的文件，都是要发给你自己的 WorkBuddy 的；`reviews/` 是组长用的，不用发。**
 
 ## 三、目录结构
 
 ```
 .
-├── README.md                     本文件
-├── QUALITY_STANDARD.md           质量标准与验收规范（核心标准文档）
-├── prompts/                      分工提示词
-│   ├── 00_通用前言.md             所有人必读
-│   ├── 01_成员A_数据采集与HDFS存储.md
-│   ├── 02_成员B_Hive数仓与MapReduce统计.md
-│   ├── 03_成员C_SparkSQL分析与MLlib建模.md
-│   └── 04_成员D_Azkaban调度与可视化展示.md
-├── reviews/                      检查与返修
-│   ├── 返修意见模板.md
-│   └── YYYYMMDD_模块_检查记录.md   （每次检查一份）
+├── README.md                            本文件
+├── prompts/                             ★ 要发给队友 WorkBuddy 的全部文件（按 00~06 顺序）
+│   ├── 00_START_HERE_通用前言_开工前先发给你的WorkBuddy.md          （所有人第 1 份）
+│   ├── 01_质量标准与验收规范_开工前发给你的WorkBuddy.md             （所有人第 2 份）
+│   ├── 02_刘烁_认领模块A_数据采集与HDFS存储_发给你的WorkBuddy.md
+│   ├── 03_邓天航_认领模块B_Hive数仓与MapReduce统计_发给你的WorkBuddy.md
+│   ├── 04_刘希泽_组长认领模块C_SparkSQL分析与MLlib建模_发给你的WorkBuddy.md
+│   ├── 05_赵旭_认领模块D_Azkaban调度与可视化展示_发给你的WorkBuddy.md
+│   └── 06_实践记录手册写作规范_每次课发给你的WorkBuddy.md           （写手册前发）
+├── reviews/                             组长检查用（不用发给队友）
+│   ├── 00_返修意见模板_组长检查用.md
+│   └── YYYYMMDD_模块_检查记录.md
 ├── docs/
-│   ├── 实践记录手册写作规范.md
+│   ├── 共享SOP仓库/                      踩坑经验共享（队友沉淀，可发 WorkBuddy 参考）
 │   └── 项目文档/
 ├── data/                         数据（原始 / 清洗后，大文件用 Git LFS 或外链）
 ├── spider/                       采集脚本
@@ -75,10 +78,10 @@
 | --- | --- |
 | 操作系统 | Ubuntu 22.04.5 live server |
 | JDK | openjdk-11（Hadoop/Spark）、openjdk-8（HBase 配套） |
-| Hadoop | 3.4.2，安装路径 /opt/hadoop |
+| Hadoop | 3.4.2，安装路径 `/opt/hadoop` |
 | 集群节点 | node1(192.168.56.11)、node3(192.168.56.13) + lab-base |
 | ZooKeeper | 外部 ZooKeeper |
-| HBase | 分布式模式，hdfs://node1:9000/demo/hbase |
+| HBase | 分布式模式，`hdfs://node1:9000/demo/hbase` |
 | Spark | Spark 3.x（兼容 Hadoop 3.4） |
 | Hive | 匹配 Hadoop 3.4.2 |
 
